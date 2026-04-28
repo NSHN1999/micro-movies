@@ -25,7 +25,7 @@ public class Movie {
   private String title;
 
   @Column(name = "year")
-  private int year;
+  private Integer year;
 
   @Column(name = "director")
   private String director;
